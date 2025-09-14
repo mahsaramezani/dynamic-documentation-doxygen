@@ -1,0 +1,43 @@
+# Project information
+PROJECT_NAME           = "Doxygen Demo Java Project"
+PROJECT_BRIEF          = "Documentation generated with Doxygen"
+
+# Input settings
+INPUT                  = src
+FILE_PATTERNS          = *.java
+RECURSIVE              = YES
+
+# Extract documentation from all members
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+# Javadoc compatibility
+JAVADOC_AUTOBRIEF      = YES
+MULTILINE_CPP_IS_BRIEF = YES
+
+# Output settings
+OUTPUT_DIRECTORY       = docs
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+GENERATE_MAN           = NO
+GENERATE_RTF           = NO
+GENERATE_XML           = NO
+
+# HTML options
+HTML_OUTPUT            = html
+HTML_TIMESTAMP         = NO
+
+# Graphviz (optional, requires graphviz)
+HAVE_DOT               = YES
+DOT_IMAGE_FORMAT       = svg
+CLASS_DIAGRAMS         = YES
+COLLABORATION_GRAPH    = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+DOT_GRAPH_MAX_NODES    = 50
+
+# Misc
+QUIET                  = NO
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
